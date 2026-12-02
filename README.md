@@ -22,8 +22,8 @@
 | | Product | My role | Proof |
 |:-:|---|---|---|
 | ⚡ | **Gasable Group**<br><sub>ENTEK.AI & Gasable · energy</sub> | AI Product Engineer & Operations Automation Lead | Cut uninvoiced supplier cost **50% in one week** (Claude + BigQuery) · 1.6M+ customers |
-| 🤖 | **[Yusr AI](https://yusr-ai.com)**<br><sub>AI customer agents</sub> | Co-founder & Lead Engineer | AI agents on WhatsApp & Instagram in Arabic dialects, English, Turkish · RAG on pgvector |
-| 🎬 | **[Casta](https://castanow.com)**<br><sub>casting app · iOS & Android</sub> | Co-founder & Lead Engineer | **2,400+ talents · 138 productions** · 94% of the code |
+| 🤖 | **[Yusr AI](https://yusr-ai.com)**<br><sub>AI customer agents</sub> | Co-founder & Lead Engineer | AI employee across ten channels (WhatsApp, Instagram, email…) in Arabic dialects, English, Turkish · RAG on pgvector |
+| 🎬 | **[Casta](https://castanow.com)**<br><sub>casting app · iOS & Android</sub> | Co-founder & Lead Engineer | **2,600+ talents · 138 productions** · 94% of the code |
 | 🛒 | **[Mnsooq](https://mnsooq.com)**<br><sub>nationwide marketplace</sub> | Founder & Sole Developer | **10,000+ users · 20,000+ listings · 8,000+ sold** |
 
 ## 🧠 Tech I ship with
